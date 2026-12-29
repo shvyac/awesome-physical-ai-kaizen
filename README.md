@@ -59,7 +59,7 @@ Models that look at camera frames and say in words what is physically happening.
 - [nvidia-cosmos/cosmos-reason2](https://github.com/nvidia-cosmos/cosmos-reason2) ![](https://shvyac.github.io/b/nvidia-cosmos/cosmos-reason2.svg) - Open reasoning VLM for physical AI: physical common sense and step-by-step reasoning over video; used by NVIDIA VSS and edge inspection agents.
 - [nvidia-cosmos/cosmos-reason1](https://github.com/nvidia-cosmos/cosmos-reason1) ![](https://shvyac.github.io/b/nvidia-cosmos/cosmos-reason1.svg) - Previous generation of Cosmos-Reason; smaller and still useful where Reason2 does not fit the hardware.
 - [OpenGVLab/InternVideo](https://github.com/OpenGVLab/InternVideo) ![](https://shvyac.github.io/b/OpenGVLab/InternVideo.svg) - Video foundation models for video understanding, retrieval and captioning.
-- [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/QwenLM/Qwen3-VL.svg) - Open-weight multimodal LLM series (Qwen3-VL) with long-video understanding and second-level temporal grounding; a general-purpose VLM for describing and querying shop-floor clips.
+- [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) ![](https://shvyac.github.io/b/QwenLM/Qwen3-VL.svg) - Open-weight multimodal LLM series (Qwen3-VL) with long-video understanding and second-level temporal grounding; a general-purpose VLM for describing and querying shop-floor clips.
 
 ---
 
@@ -91,7 +91,7 @@ Quality at the source: catch defects where they happen and feed them back as qua
 - [DeepKnowledge1/AnomaVision](https://github.com/DeepKnowledge1/AnomaVision) ![](https://shvyac.github.io/b/DeepKnowledge1/AnomaVision.svg) - Anomaly detection from normal images (PaDiM, light PatchCore) with ONNX / OpenVINO edge deployment.
 - [Robopipe/Studio](https://github.com/Robopipe/Studio) ![](https://shvyac.github.io/b/Robopipe/Studio.svg) - Defect detection with edge-compute cameras (Luxonis) connected to PLCs.
 - [ChrnyaevEK/open-aoi](https://github.com/ChrnyaevEK/open-aoi) ![](https://shvyac.github.io/b/ChrnyaevEK/open-aoi.svg) - Automated optical inspection with a GUI, built on ROS (last updated 2024).
-- [roboflow/rf-detr](https://github.com/roboflow/rf-detr) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/roboflow/rf-detr.svg) - Real-time object detection and segmentation model from Roboflow (ICLR 2026), designed for fine-tuning on small custom datasets such as parts, defects and tools.
+- [roboflow/rf-detr](https://github.com/roboflow/rf-detr) ![](https://shvyac.github.io/b/roboflow/rf-detr.svg) - Real-time object detection and segmentation model from Roboflow (ICLR 2026), designed for fine-tuning on small custom datasets such as parts, defects and tools.
 
 ---
 
@@ -116,7 +116,7 @@ Use the cameras you already have for safety: PPE, restricted zones, unsafe acts,
 - [securade/hub](https://github.com/securade/hub) ![](https://shvyac.github.io/b/securade/hub.svg) - Generative-AI edge platform that connects to existing CCTV cameras for safety monitoring (AGPL-3.0).
 - [securade/sentinel](https://github.com/securade/sentinel) ![](https://shvyac.github.io/b/securade/sentinel.svg) - Visual Q&A and video captioning for existing CCTV cameras.
 - [ZijianWang-ZW/PPE_detection](https://github.com/ZijianWang-ZW/PPE_detection) ![](https://shvyac.github.io/b/ZijianWang-ZW/PPE_detection.svg) - Real-time PPE detection with YOLO and an open dataset.
-- [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/blakeblackshear/frigate.svg) - Self-hosted NVR with real-time local object detection on IP cameras, zones and MQTT events; a practical way to record and tag existing CCTV before adding VLM steps.
+- [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ![](https://shvyac.github.io/b/blakeblackshear/frigate.svg) - Self-hosted NVR with real-time local object detection on IP cameras, zones and MQTT events; a practical way to record and tag existing CCTV before adding VLM steps.
 
 ---
 
@@ -151,6 +151,8 @@ Machine signals (cycle start/stop, alarms, counts) to align with camera events o
 - [node-opcua/node-opcua](https://github.com/node-opcua/node-opcua) ![](https://shvyac.github.io/b/node-opcua/node-opcua.svg) - OPC UA client and server in TypeScript / Node.js.
 - [FreeOpcUa/opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio) ![](https://shvyac.github.io/b/FreeOpcUa/opcua-asyncio.svg) - OPC UA library for Python (asyncio).
 - [emqx/neuron](https://github.com/emqx/neuron) ![](https://shvyac.github.io/b/emqx/neuron.svg) - Industrial connectivity server: PLC and fieldbus protocols to MQTT.
+- [open62541/open62541](https://github.com/open62541/open62541) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/open62541/open62541.svg) - C implementation of OPC UA (IEC 62541) for embedding machine signals in edge devices; MPL-2.0.
+- [Edgenesis/shifu](https://github.com/Edgenesis/shifu) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Edgenesis/shifu.svg) - Kubernetes-native IoT gateway that exposes PLCs, cameras and OPC UA devices as digital twins.
 
 ---
 

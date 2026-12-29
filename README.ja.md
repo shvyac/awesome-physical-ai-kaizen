@@ -59,7 +59,7 @@
 - [nvidia-cosmos/cosmos-reason2](https://github.com/nvidia-cosmos/cosmos-reason2) ![](https://shvyac.github.io/b/nvidia-cosmos/cosmos-reason2.svg) - フィジカルAI向けのオープンな推論VLM。映像に対する物理的な常識と段階的な推論。NVIDIA VSS やエッジ検査エージェントで利用。
 - [nvidia-cosmos/cosmos-reason1](https://github.com/nvidia-cosmos/cosmos-reason1) ![](https://shvyac.github.io/b/nvidia-cosmos/cosmos-reason1.svg) - Cosmos-Reason の前世代。Reason2 が載らないハードウェアで選択肢になる。
 - [OpenGVLab/InternVideo](https://github.com/OpenGVLab/InternVideo) ![](https://shvyac.github.io/b/OpenGVLab/InternVideo.svg) - 映像理解・検索・キャプション生成のための映像基盤モデル。
-- [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/QwenLM/Qwen3-VL.svg) - オープンウェイトのマルチモーダル LLM シリーズ（Qwen3-VL）。長時間動画の理解と秒単位の時間グラウンディングに対応し、現場映像の説明・質問応答に使える汎用 VLM。
+- [QwenLM/Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) ![](https://shvyac.github.io/b/QwenLM/Qwen3-VL.svg) - オープンウェイトのマルチモーダル LLM シリーズ（Qwen3-VL）。長時間動画の理解と秒単位の時間グラウンディングに対応し、現場映像の説明・質問応答に使える汎用 VLM。
 
 ---
 
@@ -91,7 +91,7 @@
 - [DeepKnowledge1/AnomaVision](https://github.com/DeepKnowledge1/AnomaVision) ![](https://shvyac.github.io/b/DeepKnowledge1/AnomaVision.svg) - 正常画像からの異常検知（PaDiM、軽量 PatchCore）。ONNX／OpenVINO でエッジに展開。
 - [Robopipe/Studio](https://github.com/Robopipe/Studio) ![](https://shvyac.github.io/b/Robopipe/Studio.svg) - エッジ演算カメラ（Luxonis）と PLC を連携させた欠陥検出。
 - [ChrnyaevEK/open-aoi](https://github.com/ChrnyaevEK/open-aoi) ![](https://shvyac.github.io/b/ChrnyaevEK/open-aoi.svg) - GUI 付きの自動光学検査（AOI）。ROS ベース（最終更新 2024 年）。
-- [roboflow/rf-detr](https://github.com/roboflow/rf-detr) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/roboflow/rf-detr.svg) - Roboflow のリアルタイム物体検出・セグメンテーションモデル（ICLR 2026）。部品・欠陥・工具など少量の独自データでのファインチューニング向けに設計。
+- [roboflow/rf-detr](https://github.com/roboflow/rf-detr) ![](https://shvyac.github.io/b/roboflow/rf-detr.svg) - Roboflow のリアルタイム物体検出・セグメンテーションモデル（ICLR 2026）。部品・欠陥・工具など少量の独自データでのファインチューニング向けに設計。
 
 ---
 
@@ -116,7 +116,7 @@
 - [securade/hub](https://github.com/securade/hub) ![](https://shvyac.github.io/b/securade/hub.svg) - 既存の監視カメラにつなぐ生成 AI エッジ安全監視プラットフォーム（AGPL-3.0）。
 - [securade/sentinel](https://github.com/securade/sentinel) ![](https://shvyac.github.io/b/securade/sentinel.svg) - 既存の監視カメラ映像に対する質問応答と映像キャプション生成。
 - [ZijianWang-ZW/PPE_detection](https://github.com/ZijianWang-ZW/PPE_detection) ![](https://shvyac.github.io/b/ZijianWang-ZW/PPE_detection.svg) - YOLO によるリアルタイム保護具検出と公開データセット。
-- [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/blakeblackshear/frigate.svg) - IP カメラでリアルタイムのローカル物体検出・ゾーン設定・MQTT イベント通知ができるセルフホスト型 NVR。VLM を足す前に既存 CCTV の録画とタグ付けを始める実用的な手段。
+- [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ![](https://shvyac.github.io/b/blakeblackshear/frigate.svg) - IP カメラでリアルタイムのローカル物体検出・ゾーン設定・MQTT イベント通知ができるセルフホスト型 NVR。VLM を足す前に既存 CCTV の録画とタグ付けを始める実用的な手段。
 
 ---
 
@@ -151,6 +151,8 @@
 - [node-opcua/node-opcua](https://github.com/node-opcua/node-opcua) ![](https://shvyac.github.io/b/node-opcua/node-opcua.svg) - TypeScript／Node.js による OPC UA クライアントとサーバー。
 - [FreeOpcUa/opcua-asyncio](https://github.com/FreeOpcUa/opcua-asyncio) ![](https://shvyac.github.io/b/FreeOpcUa/opcua-asyncio.svg) - Python（asyncio）用の OPC UA ライブラリ。
 - [emqx/neuron](https://github.com/emqx/neuron) ![](https://shvyac.github.io/b/emqx/neuron.svg) - 産業用接続サーバー。PLC やフィールドバスのプロトコルを MQTT に変換。
+- [open62541/open62541](https://github.com/open62541/open62541) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/open62541/open62541.svg) - OPC UA（IEC 62541）の C 実装。エッジ機器に設備信号の取得を組み込める（MPL-2.0）。
+- [Edgenesis/shifu](https://github.com/Edgenesis/shifu) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/Edgenesis/shifu.svg) - Kubernetes ネイティブな IoT ゲートウェイ。PLC・カメラ・OPC UA 機器をデジタルツインとして扱う。
 
 ---
 
