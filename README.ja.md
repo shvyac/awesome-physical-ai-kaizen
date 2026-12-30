@@ -214,6 +214,7 @@
 - [jonathanwvd/awesome-industrial-datasets](https://github.com/jonathanwvd/awesome-industrial-datasets) ![](https://shvyac.github.io/b/jonathanwvd/awesome-industrial-datasets.svg) - 公開されている産業データセット。
 - [jinwchoi/awesome-action-recognition](https://github.com/jinwchoi/awesome-action-recognition) ![](https://shvyac.github.io/b/jinwchoi/awesome-action-recognition.svg) - 動作認識のリソース。
 - [HighFiveDetroit/awesome-industrial](https://github.com/HighFiveDetroit/awesome-industrial) ![](https://shvyac.github.io/b/HighFiveDetroit/awesome-industrial.svg) - Industry 4.0 の研究・イベント・OSS（2021 年以降更新なし）。
+- [fendouai/awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) ![](https://shvyac.github.io/b/fendouai/awesome-embodied-ai.svg) - ロボットハードウェア、シミュレーション、学習用データセット、マニピュレーションのベンチマークをまとめたリソース集。
 
 ---
 

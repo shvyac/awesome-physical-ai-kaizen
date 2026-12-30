@@ -214,6 +214,7 @@ Research that connects the layers of this list. Code was not found for these unl
 - [jonathanwvd/awesome-industrial-datasets](https://github.com/jonathanwvd/awesome-industrial-datasets) ![](https://shvyac.github.io/b/jonathanwvd/awesome-industrial-datasets.svg) - Public industrial datasets.
 - [jinwchoi/awesome-action-recognition](https://github.com/jinwchoi/awesome-action-recognition) ![](https://shvyac.github.io/b/jinwchoi/awesome-action-recognition.svg) - Action recognition resources.
 - [HighFiveDetroit/awesome-industrial](https://github.com/HighFiveDetroit/awesome-industrial) ![](https://shvyac.github.io/b/HighFiveDetroit/awesome-industrial.svg) - Industry 4.0 research, events and open-source projects (not updated since 2021).
+- [fendouai/awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai) ![](https://shvyac.github.io/b/fendouai/awesome-embodied-ai.svg) - Curated robot hardware, simulation, learning datasets and manipulation benchmark references.
 
 ---
 
